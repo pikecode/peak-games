@@ -1,0 +1,95 @@
+/* 主题颜色 */
+/* 游戏分类颜色 */
+/* 文字颜色 */
+/* 背景颜色 */
+/* 圆角 */
+/* 阴影 */
+.memory-game.data-v-28338036 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.game-tip.data-v-28338036 {
+  margin-bottom: 30rpx;
+}
+.game-tip text.data-v-28338036 {
+  font-size: 28rpx;
+  color: #666;
+}
+.card-grid.data-v-28338036 {
+  display: grid;
+  gap: 16rpx;
+  width: 100%;
+  max-width: 600rpx;
+}
+.card-grid.grid-3.data-v-28338036 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.card-grid.grid-4.data-v-28338036 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.card.data-v-28338036 {
+  aspect-ratio: 1;
+  perspective: 1000rpx;
+  cursor: pointer;
+}
+.card .card-inner.data-v-28338036 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s;
+  transform-style: preserve-3d;
+}
+.card.flipped .card-inner.data-v-28338036, .card.matched .card-inner.data-v-28338036 {
+  transform: rotateY(180deg);
+}
+.card.matched .card-back.data-v-28338036 {
+  opacity: 0.7;
+}
+.card .card-front.data-v-28338036,
+.card .card-back.data-v-28338036 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.15);
+}
+.card .card-front.data-v-28338036 {
+  background: linear-gradient(135deg, #6B5CE7, #8B7CF7);
+}
+.card .card-front .card-symbol.data-v-28338036 {
+  font-size: 48rpx;
+  color: #fff;
+}
+.card .card-back.data-v-28338036 {
+  transform: rotateY(180deg);
+}
+.card .card-back .card-icon.data-v-28338036 {
+  font-size: 48rpx;
+}
+.stats.data-v-28338036 {
+  display: flex;
+  justify-content: center;
+  gap: 60rpx;
+  margin-top: 40rpx;
+}
+.stats .stat-item.data-v-28338036 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stats .stat-item .stat-label.data-v-28338036 {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 8rpx;
+}
+.stats .stat-item .stat-value.data-v-28338036 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}

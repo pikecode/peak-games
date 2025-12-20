@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/select/index",
+    "pages/game/index",
+    "pages/result/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "灵活脑学校",
+    "navigationBarBackgroundColor": "#6B5CE7",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

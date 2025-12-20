@@ -1,0 +1,42 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "灵活脑学校",
+        "navigationBarBackgroundColor": "#6B5CE7",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/select/index",
+      "style": {
+        "navigationBarTitleText": "选择训练",
+        "navigationBarBackgroundColor": "#6B5CE7",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/game/index",
+      "style": {
+        "navigationBarTitleText": "游戏中",
+        "navigationBarBackgroundColor": "#6B5CE7",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/result/index",
+      "style": {
+        "navigationBarTitleText": "训练结果",
+        "navigationBarBackgroundColor": "#6B5CE7",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "灵活脑学校",
+    "navigationBarBackgroundColor": "#6B5CE7",
+    "backgroundColor": "#F8F8F8"
+  }
+}

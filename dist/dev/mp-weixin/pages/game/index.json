@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "游戏中",
+  "navigationBarBackgroundColor": "#6B5CE7",
+  "navigationBarTextStyle": "white",
+  "usingComponents": {
+    "memory-card-game": "../../components/games/memory/MemoryCardGame",
+    "calculate-game": "../../components/games/calculate/CalculateGame",
+    "identify-game": "../../components/games/identify/IdentifyGame"
+  }
+}

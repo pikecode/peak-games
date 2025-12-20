@@ -1,0 +1,117 @@
+/* 主题颜色 */
+/* 游戏分类颜色 */
+/* 文字颜色 */
+/* 背景颜色 */
+/* 圆角 */
+/* 阴影 */
+.calculate-game.data-v-e3e5a861 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.question-area.data-v-e3e5a861 {
+  width: 100%;
+  margin-bottom: 60rpx;
+}
+.question-area .question-card.data-v-e3e5a861 {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 60rpx 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.08);
+  margin-bottom: 20rpx;
+}
+.question-area .question-card .question-text.data-v-e3e5a861 {
+  font-size: 56rpx;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  display: block;
+}
+.question-area .question-progress.data-v-e3e5a861 {
+  text-align: center;
+}
+.question-area .question-progress text.data-v-e3e5a861 {
+  font-size: 26rpx;
+  color: #999;
+}
+.answer-area.data-v-e3e5a861 {
+  width: 100%;
+}
+.answer-area .options-grid.data-v-e3e5a861 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+}
+.answer-area .options-grid .option-btn.data-v-e3e5a861 {
+  background: #fff;
+  border: 4rpx solid #e0e0e0;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  text-align: center;
+  transition: all 0.2s;
+}
+.answer-area .options-grid .option-btn.data-v-e3e5a861:active {
+  transform: scale(0.98);
+}
+.answer-area .options-grid .option-btn.correct.data-v-e3e5a861 {
+  background: #4ECDC4;
+  border-color: #4ECDC4;
+}
+.answer-area .options-grid .option-btn.correct .option-text.data-v-e3e5a861 {
+  color: #fff;
+}
+.answer-area .options-grid .option-btn.wrong.data-v-e3e5a861 {
+  background: #FF6B6B;
+  border-color: #FF6B6B;
+}
+.answer-area .options-grid .option-btn.wrong .option-text.data-v-e3e5a861 {
+  color: #fff;
+}
+.answer-area .options-grid .option-btn .option-text.data-v-e3e5a861 {
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #333;
+}
+.keyboard-area.data-v-e3e5a861 {
+  width: 100%;
+  margin-top: 40rpx;
+}
+.keyboard-area .input-display.data-v-e3e5a861 {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  text-align: center;
+}
+.keyboard-area .input-display .input-text.data-v-e3e5a861 {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #6B5CE7;
+}
+.keyboard-area .keyboard-grid.data-v-e3e5a861 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16rpx;
+}
+.keyboard-area .keyboard-grid .key-btn.data-v-e3e5a861 {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+.keyboard-area .keyboard-grid .key-btn text.data-v-e3e5a861 {
+  font-size: 36rpx;
+  color: #333;
+}
+.keyboard-area .keyboard-grid .key-btn.delete.data-v-e3e5a861 {
+  background: #FFE66D;
+}
+.keyboard-area .keyboard-grid .key-btn.confirm.data-v-e3e5a861 {
+  background: #4ECDC4;
+}
+.keyboard-area .keyboard-grid .key-btn.confirm text.data-v-e3e5a861 {
+  color: #fff;
+  font-size: 28rpx;
+}

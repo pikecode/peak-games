@@ -1,0 +1,168 @@
+/* 主题颜色 */
+/* 游戏分类颜色 */
+/* 文字颜色 */
+/* 背景颜色 */
+/* 圆角 */
+/* 阴影 */
+.home.data-v-2c5296db {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #6B5CE7 0%, #8B7CF7 100%);
+  padding-bottom: 40rpx;
+}
+.header.data-v-2c5296db {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60rpx 0 40rpx;
+}
+.header .brain-icon.data-v-2c5296db {
+  width: 120rpx;
+  height: 120rpx;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+.header .brain-icon .icon-text.data-v-2c5296db {
+  font-size: 60rpx;
+}
+.header .title.data-v-2c5296db {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10rpx;
+}
+.header .subtitle.data-v-2c5296db {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.8);
+}
+.user-card.data-v-2c5296db {
+  margin: 0 30rpx 30rpx;
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 30rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.1);
+}
+.user-card .user-info.data-v-2c5296db {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx;
+  padding-bottom: 30rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.user-card .user-info .avatar.data-v-2c5296db {
+  width: 80rpx;
+  height: 80rpx;
+  background: linear-gradient(135deg, #6B5CE7, #8B7CF7);
+  border-radius: 40rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20rpx;
+}
+.user-card .user-info .avatar .avatar-text.data-v-2c5296db {
+  color: #fff;
+  font-size: 36rpx;
+  font-weight: bold;
+}
+.user-card .user-info .user-detail.data-v-2c5296db {
+  display: flex;
+  flex-direction: column;
+}
+.user-card .user-info .user-detail .nickname.data-v-2c5296db {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 6rpx;
+}
+.user-card .user-info .user-detail .level.data-v-2c5296db {
+  font-size: 24rpx;
+  color: #666;
+}
+.user-card .stats.data-v-2c5296db {
+  display: flex;
+  justify-content: space-around;
+}
+.user-card .stats .stat-item.data-v-2c5296db {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.user-card .stats .stat-item .stat-value.data-v-2c5296db {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #6B5CE7;
+}
+.user-card .stats .stat-item .stat-label.data-v-2c5296db {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 6rpx;
+}
+.start-section.data-v-2c5296db {
+  padding: 0 30rpx 40rpx;
+}
+.start-section .start-btn.data-v-2c5296db {
+  width: 100%;
+  height: 100rpx;
+  background: linear-gradient(135deg, #FFE66D, #FFC107);
+  border-radius: 50rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(255, 193, 7, 0.4);
+}
+.start-section .start-btn.data-v-2c5296db::after {
+  border: none;
+}
+.start-section .start-btn .btn-text.data-v-2c5296db {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-right: 16rpx;
+}
+.start-section .start-btn .btn-icon.data-v-2c5296db {
+  font-size: 32rpx;
+  color: #333;
+}
+.categories.data-v-2c5296db {
+  background: #fff;
+  border-radius: 32rpx 32rpx 0 0;
+  padding: 40rpx 30rpx;
+  min-height: 400rpx;
+}
+.categories .section-title.data-v-2c5296db {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30rpx;
+  display: block;
+}
+.categories .category-grid.data-v-2c5296db {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+}
+.categories .category-grid .category-item.data-v-2c5296db {
+  padding: 30rpx 20rpx;
+  border-radius: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.categories .category-grid .category-item .category-icon.data-v-2c5296db {
+  font-size: 48rpx;
+  margin-bottom: 12rpx;
+}
+.categories .category-grid .category-item .category-name.data-v-2c5296db {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 6rpx;
+}
+.categories .category-grid .category-item .category-desc.data-v-2c5296db {
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.9);
+}
